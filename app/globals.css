@@ -4,47 +4,51 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Background: #111111 */
-  --background: oklch(0.13 0 0);
-  /* Text: #F5F5F5 */
-  --foreground: oklch(0.96 0 0);
-  /* Cards: #1A1A1A */
-  --card: oklch(0.16 0 0);
-  --card-foreground: oklch(0.96 0 0);
-  --popover: oklch(0.16 0 0);
-  --popover-foreground: oklch(0.96 0 0);
-  /* Main buttons: #E10600 (Hot Wheels Red) */
-  --primary: oklch(0.52 0.24 27);
-  --primary-foreground: oklch(0.98 0 0);
-  --secondary: oklch(0.2 0 0);
-  --secondary-foreground: oklch(0.96 0 0);
-  --muted: oklch(0.2 0 0);
-  --muted-foreground: oklch(0.65 0 0);
-  /* Small accents/filters: #0066FF (Blue) */
-  --accent: oklch(0.55 0.22 260);
-  --accent-foreground: oklch(0.98 0 0);
-  --destructive: oklch(0.52 0.24 27);
+  /* Background: #0B1220 - Deep navy */
+  --background: oklch(0.15 0.03 250);
+  /* Text: #F8FAFC - Clean white */
+  --foreground: oklch(0.98 0 0);
+  /* Card background: #111827 - Dark navy */
+  --card: oklch(0.18 0.025 250);
+  --card-foreground: oklch(0.98 0 0);
+  --popover: oklch(0.18 0.025 250);
+  --popover-foreground: oklch(0.98 0 0);
+  /* Primary button: #38BDF8 - Sky blue */
+  --primary: oklch(0.75 0.14 220);
+  --primary-foreground: oklch(0.15 0.03 250);
+  /* Secondary: darker blue tone */
+  --secondary: oklch(0.22 0.025 250);
+  --secondary-foreground: oklch(0.98 0 0);
+  /* Muted: #94A3B8 */
+  --muted: oklch(0.22 0.02 250);
+  --muted-foreground: oklch(0.7 0.02 250);
+  /* Accent: #60A5FA - Secondary accent blue */
+  --accent: oklch(0.7 0.12 240);
+  --accent-foreground: oklch(0.15 0.03 250);
+  /* Destructive: #EF4444 */
+  --destructive: oklch(0.58 0.22 25);
   --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.28 0 0);
-  --input: oklch(0.2 0 0);
-  --ring: oklch(0.52 0.24 27);
-  /* Highlights/prices: #FF6A00 (Orange) */
-  --chart-1: oklch(0.52 0.24 27);
-  --chart-2: oklch(0.55 0.22 260);
-  --chart-3: oklch(0.72 0.2 50);
-  --chart-4: oklch(0.75 0.15 80);
-  --chart-5: oklch(0.6 0.2 320);
+  /* Border: #1E293B */
+  --border: oklch(0.28 0.025 250);
+  --input: oklch(0.22 0.025 250);
+  --ring: oklch(0.75 0.14 220);
+  /* Chart colors - sky blue palette */
+  --chart-1: oklch(0.75 0.14 220);
+  --chart-2: oklch(0.7 0.12 240);
+  --chart-3: oklch(0.8 0.1 220);
+  --chart-4: oklch(0.65 0.15 230);
+  --chart-5: oklch(0.6 0.1 250);
   --radius: 0.5rem;
-  --sidebar: oklch(0.13 0 0);
-  --sidebar-foreground: oklch(0.96 0 0);
-  --sidebar-primary: oklch(0.52 0.24 27);
-  --sidebar-primary-foreground: oklch(0.98 0 0);
-  --sidebar-accent: oklch(0.2 0 0);
-  --sidebar-accent-foreground: oklch(0.96 0 0);
-  --sidebar-border: oklch(0.28 0 0);
-  --sidebar-ring: oklch(0.52 0.24 27);
-  /* Highlights/prices: #FF6A00 (Orange) */
-  --highlight: oklch(0.72 0.2 50);
+  --sidebar: oklch(0.15 0.03 250);
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.75 0.14 220);
+  --sidebar-primary-foreground: oklch(0.15 0.03 250);
+  --sidebar-accent: oklch(0.22 0.025 250);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.28 0.025 250);
+  --sidebar-ring: oklch(0.75 0.14 220);
+  /* Highlight/prices: #7DD3FC - Light sky blue */
+  --highlight: oklch(0.83 0.1 220);
 }
 
 
