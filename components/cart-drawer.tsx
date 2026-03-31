@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { Minus, Plus, Trash2, X } from 'lucide-react'
 import { useCart } from '@/lib/cart-context'
 import { Button } from '@/components/ui/button'
-import { Sheet, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet'
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from '@/components/ui/sheet'
 import { Separator } from '@/components/ui/separator'
 
 export function CartDrawer() {
@@ -16,6 +16,7 @@ export function CartDrawer() {
       <SheetContent className="bg-background border-border w-full sm:max-w-lg flex flex-col">
         <SheetHeader>
           <SheetTitle className="text-foreground font-display text-xl">Your Cart</SheetTitle>
+          <SheetDescription className="sr-only">Review and manage items in your shopping cart</SheetDescription>
         </SheetHeader>
 
         {items.length === 0 ? (
@@ -44,7 +45,7 @@ export function CartDrawer() {
                         {product.name}
                       </h4>
                       <p className="text-xs text-muted-foreground">{product.series}</p>
-                      <p className="text-sm font-semibold text-primary mt-1">
+                      <p className="text-sm font-semibold text-highlight mt-1">
                         ${product.price.toFixed(2)}
                       </p>
                       <div className="flex items-center gap-2 mt-2">
@@ -83,7 +84,7 @@ export function CartDrawer() {
             <div className="border-t border-border pt-4 space-y-4">
               <div className="flex items-center justify-between">
                 <span className="text-muted-foreground">Subtotal</span>
-                <span className="text-lg font-bold text-foreground">
+                <span className="text-lg font-bold text-highlight">
                   ${totalPrice.toFixed(2)}
                 </span>
               </div>

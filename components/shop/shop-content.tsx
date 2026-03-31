@@ -13,7 +13,7 @@ import {
   SelectTrigger, 
   SelectValue 
 } from '@/components/ui/select'
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetDescription } from '@/components/ui/sheet'
 import { Badge } from '@/components/ui/badge'
 
 interface ShopContentProps {
@@ -132,6 +132,7 @@ export function ShopContent({ initialSeries, initialRarity }: ShopContentProps) 
             <SheetContent side="left" className="bg-background border-border">
               <SheetHeader>
                 <SheetTitle className="text-foreground">Filters</SheetTitle>
+                <SheetDescription className="sr-only">Filter products by series and rarity</SheetDescription>
               </SheetHeader>
               <div className="mt-6">
                 <FiltersContent />

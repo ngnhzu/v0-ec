@@ -264,7 +264,7 @@ export function CheckoutForm() {
 
             <div className="flex justify-between text-lg font-bold">
               <span className="text-foreground">Total</span>
-              <span className="text-foreground">${total.toFixed(2)}</span>
+              <span className="text-highlight">${total.toFixed(2)}</span>
             </div>
 
             {totalPrice < 50 && (

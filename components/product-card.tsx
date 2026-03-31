@@ -69,7 +69,7 @@ export function ProductCard({ product, featured = false }: ProductCardProps) {
         
         <div className="flex items-center justify-between mt-3">
           <div className="flex items-center gap-2">
-            <span className="text-lg font-bold text-foreground">
+            <span className="text-lg font-bold text-highlight">
               ${product.price.toFixed(2)}
             </span>
             {product.originalPrice && (

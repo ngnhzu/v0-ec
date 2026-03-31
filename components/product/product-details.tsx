@@ -80,7 +80,7 @@ export function ProductDetails({ product }: ProductDetailsProps) {
           </h1>
 
           <div className="flex items-center gap-3 mb-6">
-            <span className="text-3xl font-bold text-foreground">
+            <span className="text-3xl font-bold text-highlight">
               ${product.price.toFixed(2)}
             </span>
             {product.originalPrice && (

@@ -5,7 +5,7 @@ import { ShoppingCart, Menu, X, Search } from 'lucide-react'
 import { useState } from 'react'
 import { useCart } from '@/lib/cart-context'
 import { Button } from '@/components/ui/button'
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet'
+import { Sheet, SheetContent, SheetTrigger, SheetTitle, SheetDescription } from '@/components/ui/sheet'
 
 export function Header() {
   const { totalItems, setIsOpen } = useCart()
@@ -76,6 +76,8 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="bg-background border-border">
+                <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
+                <SheetDescription className="sr-only">Main navigation links</SheetDescription>
                 <div className="flex flex-col gap-6 mt-8">
                   {navLinks.map(link => (
                     <Link
